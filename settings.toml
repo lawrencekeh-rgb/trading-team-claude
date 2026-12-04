@@ -53,7 +53,7 @@ send_dashboard_file_weekly = true   # also send the dashboard HTML to Telegram o
 [dashboard]
 output_dir = "dashboard"            # index.html is written here every run
 copy_to = ""                        # optional extra folder, e.g. "G:/My Drive/FundFlowScanner/dashboard"
-github_pages_repo = ""              # e.g. "lawrencekeh-rgb/trading-dashboard" (leave empty to skip)
+github_pages_repo = "lawrencekeh-rgb/trading-team"   # gives the dashboard link in Telegram
 github_pages_branch = "main"
 github_pages_path = "docs/index.html"
 
