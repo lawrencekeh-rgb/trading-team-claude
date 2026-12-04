@@ -1,0 +1,53 @@
+{
+ "G024R": {
+  "status": "active",
+  "history": [
+   {
+    "date": "2026-12-04",
+    "n": 670,
+    "win": 0.28507462686567164,
+    "avg": -0.005267432360957867,
+    "baseline": 0.0012755054714496733,
+    "edge": -0.00654293783240754,
+    "small_acct_avg": -0.015267432360957867,
+    "live_n": 0,
+    "live_avg": null,
+    "status": "active"
+   }
+  ]
+ },
+ "C02": {
+  "status": "probation",
+  "history": [
+   {
+    "date": "2026-12-04",
+    "n": 138,
+    "win": 0.2318840579710145,
+    "avg": -0.020182815227681568,
+    "baseline": -0.002762052812797242,
+    "edge": -0.017420762414884328,
+    "small_acct_avg": -0.03018281522768157,
+    "live_n": 0,
+    "live_avg": null,
+    "status": "probation"
+   }
+  ]
+ },
+ "G176": {
+  "status": "candidate",
+  "history": [
+   {
+    "date": "2026-12-04",
+    "n": 125,
+    "win": 0.24,
+    "avg": 0.05023464495226126,
+    "baseline": 0.0012755054714496733,
+    "edge": 0.048959139480811584,
+    "small_acct_avg": 0.040234644952261256,
+    "live_n": 0,
+    "live_avg": null,
+    "status": "candidate"
+   }
+  ]
+ }
+}

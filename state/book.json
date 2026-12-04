@@ -1,0 +1,28 @@
+{
+ "cash": 500.0,
+ "start": 500.0,
+ "peak": 500.0,
+ "positions": [],
+ "pending": [
+  {
+   "ticker": "IBM",
+   "strategy": "G024R",
+   "theme": "other (S&P 500)",
+   "exit": "SMA50",
+   "signal_date": "2026-12-03",
+   "signal_close": 274.6700134277344,
+   "size": 198.0,
+   "reason": "closed $274.67, above its 50-day high $258.09 on 2.6x normal volume; beat SPY by +22% over 3 months",
+   "context": ""
+  }
+ ],
+ "equity": [
+  {
+   "date": "2026-12-03",
+   "equity": 500.0,
+   "spy": 739.1799926757812
+  }
+ ],
+ "started": "2026-12-03",
+ "last_session": "2026-12-03"
+}
