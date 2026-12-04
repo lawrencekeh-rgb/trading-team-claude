@@ -1,0 +1,38 @@
+# Optional: run the team in GitHub's cloud instead of your PC.
+# 23:00 UTC Mon-Fri = 7:00 AM Singapore Tue-Sat, after the US close.
+# Repository secrets needed: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, SEC_USER_AGENT.
+# The dashboard is committed to docs/index.html; turn on GitHub Pages from the docs/ folder.
+name: Trading Team daily run
+on:
+  schedule:
+    - cron: "0 23 * * 1-5"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: trading-team
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Morning run
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: python run_daily.py --fresh-data
+      - name: Save state and dashboard
+        if: always()
+        run: |
+          mkdir -p docs && cp dashboard/index.html docs/index.html || true
+          git config user.name "trading-team-bot"
+          git config user.email "trading-team-bot@users.noreply.github.com"
+          git add state docs dashboard
+          git reset -q state/prices.pkl || true
+          git commit -m "Daily run $(date -u +%F)" || echo "nothing to commit"
+          git push

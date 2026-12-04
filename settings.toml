@@ -1,0 +1,69 @@
+# Trading Team settings (safe to share: no secrets in this file).
+# Secrets (Telegram token, GitHub token, SEC contact) go in secrets.toml.
+
+[account]
+capital_usd = 2500          # total money for this plan (raised from 1,500 on 2026-12-03)
+core_pct = 80               # long-term core held in the ETFs below
+core_etfs = ["SPY", "QQQ"]  # split equally
+mode = "paper"              # "paper" only. Live order placement is not built on purpose.
+fractional_shares = true    # moomoo SG allows fractional US shares
+
+[risk]                      # plain-code rules: the Risk Manager never bends these
+max_positions = 5           # satellite stocks held at once
+max_per_theme = 2           # stocks from the same theme basket at once
+max_new_buys_per_day = 2
+stop_loss_pct = 8           # stop order below the fill price, placed with every buy
+risk_per_trade_pct = 2      # most of TOTAL capital a single stop-out may lose
+max_drawdown_pct = 15       # satellite down this much from its peak -> no new buys
+fee_per_order = 0.99        # moomoo SG US stock fee per order (USD)
+slippage_pct = 0.10         # assumed slippage each side
+max_fee_drag_pct = 1.0      # skip buys whose round-trip fees exceed this % of the position
+max_gap_chase_pct = 3       # skip a buy if it opens this much above the signal close
+earnings_blackout_days = 5  # no buys this many days before earnings
+discuss_price_above = 300   # stocks above this price are flagged for discussion, not bought
+regime_filter = true        # no new satellite buys while SPY is below its 200-day average
+
+[scanner]
+strategies = ["G024R", "C02"]   # strategies the scanner may buy with (see agents/signals.py)
+include_sp500 = true             # scan current S&P 500 members as well as the watchlist
+min_price = 3
+min_dollar_volume = 2000000      # 20-day average traded value
+history = "2y"
+
+[strategy]
+review_day = "Sat"          # weekly strategy review (Singapore day of the run)
+lookback_days = 252         # how far back the weekly review re-tests each strategy
+auto_promote = false        # candidates need your OK before they can trade
+strategy_lab_promoted = "../strategy_lab/promoted.json"
+
+[news]
+headlines_per_stock = 3
+market_feeds = [
+  "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+  "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+  "https://www.cnbc.com/id/20910258/device/rss/rss.html",
+]
+filing_lookback_days = 10
+
+[report]
+weekly_day = "Sat"          # Singapore day the weekly summary is added
+timezone = "Asia/Singapore"
+send_dashboard_file_weekly = true   # also send the dashboard HTML to Telegram on the weekly day
+
+[dashboard]
+output_dir = "dashboard"            # index.html is written here every run
+copy_to = ""                        # optional extra folder, e.g. "G:/My Drive/FundFlowScanner/dashboard"
+github_pages_repo = ""              # e.g. "lawrencekeh-rgb/trading-dashboard" (leave empty to skip)
+github_pages_branch = "main"
+github_pages_path = "docs/index.html"
+
+# Theme baskets (Lawrence's watchlist). The Risk Manager caps holdings per basket.
+[watchlist]
+ai_semis = ["NVDA","AMD","AVGO","TSM","ASML","AMAT","LRCX","KLAC","MU","MRVL","ANET","SMCI","COHR","LITE","CIEN","GLW","AAOI","INTC","QCOM","TXN","ON","WOLF","AXTI","ATOM","LWLG","POET"]
+power_nuclear = ["VRT","ETN","PWR","CEG","VST","CCJ","LEU","UEC","BWXT","FSLR","OKLO","SMR","NNE"]
+cyber_software = ["CRWD","PANW","ZS","FTNT","NET","PLTR","S","CRM","ADBE","ORCL","NOW"]
+defense_space = ["KTOS","AVAV","LMT","RTX","BA","RKLB"]
+btc_miners_ai = ["MARA","RIOT","CLSK","IREN","WULF","HUT","CIFR"]
+crypto_fintech = ["COIN","HOOD","SOFI","PYPL","AFRM","UPST"]
+minerals_copper = ["FCX","SCCO","MP","TECK","IE"]
+hyperscalers = ["AAPL","MSFT","GOOGL","AMZN","META"]

@@ -1,0 +1,7 @@
+secrets.toml
+state/prices.pkl
+state/*.tmp
+state/*.corrupt
+logs/
+__pycache__/
+KILL_SWITCH
