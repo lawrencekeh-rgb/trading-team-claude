@@ -1,8 +1,8 @@
 {
  "status": "ok",
- "started_at": "2026-12-04T08:27:42.406758+00:00",
- "finished_at": "2026-12-04T08:28:12.799485+00:00",
- "session": "2026-12-03",
- "telegram_ok": true,
- "telegram_msg": "sent"
+ "started_at": "2026-12-05T04:09:20.563853+00:00",
+ "finished_at": "2026-12-05T04:09:54.213376+00:00",
+ "session": "2026-12-04",
+ "telegram_ok": false,
+ "telegram_msg": "Telegram HTTP 400: {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: can't parse entities: Unsupported start tag \\\"\\\" at byte offset 500\"}"
 }

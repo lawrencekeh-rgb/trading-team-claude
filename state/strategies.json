@@ -13,11 +13,23 @@
     "live_n": 0,
     "live_avg": null,
     "status": "active"
+   },
+   {
+    "date": "2026-12-05",
+    "n": 670,
+    "win": 0.28059701492537314,
+    "avg": -0.005793273033529527,
+    "baseline": 0.003299645104824464,
+    "edge": -0.009092918138353992,
+    "small_acct_avg": -0.015793273033529526,
+    "live_n": 0,
+    "live_avg": null,
+    "status": "active"
    }
   ]
  },
  "C02": {
-  "status": "probation",
+  "status": "retired",
   "history": [
    {
     "date": "2026-12-04",
@@ -30,6 +42,18 @@
     "live_n": 0,
     "live_avg": null,
     "status": "probation"
+   },
+   {
+    "date": "2026-12-05",
+    "n": 137,
+    "win": 0.23357664233576642,
+    "avg": -0.019657639165797405,
+    "baseline": -0.00266484329908073,
+    "edge": -0.016992795866716676,
+    "small_acct_avg": -0.029657639165797403,
+    "live_n": 0,
+    "live_avg": null,
+    "status": "retired"
    }
   ]
  },
@@ -44,6 +68,18 @@
     "baseline": 0.0012755054714496733,
     "edge": 0.048959139480811584,
     "small_acct_avg": 0.040234644952261256,
+    "live_n": 0,
+    "live_avg": null,
+    "status": "candidate"
+   },
+   {
+    "date": "2026-12-05",
+    "n": 125,
+    "win": 0.24,
+    "avg": 0.05016286985837656,
+    "baseline": 0.003299645104824464,
+    "edge": 0.0468632247535521,
+    "small_acct_avg": 0.04016286985837656,
     "live_n": 0,
     "live_avg": null,
     "status": "candidate"
