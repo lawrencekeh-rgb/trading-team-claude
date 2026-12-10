@@ -13,14 +13,14 @@
    "shares": 0.7155856602036889,
    "stop": 254.56071876586913,
    "high_close": 286.19000244140625,
-   "last_date": "2026-12-08",
+   "last_date": "2026-12-09",
    "reason": "closed $274.67, above its 50-day high $258.09 on 2.6x normal volume; beat SPY by +22% over 3 months",
    "context": "",
-   "last_close": 286.19000244140625,
-   "unreal_pct": 3.431041333701512,
-   "exit_line": 241.01515716552734,
+   "last_close": 283.5899963378906,
+   "unreal_pct": 2.4913811902076644,
+   "exit_line": 242.3173699951172,
    "exit_line_label": "50-day average",
-   "days_held": 3
+   "days_held": 4
   }
  ],
  "pending": [],
@@ -44,8 +44,13 @@
    "date": "2026-12-08",
    "equity": 505.8,
    "spy": 724.3599853515625
+  },
+  {
+   "date": "2026-12-09",
+   "equity": 503.94,
+   "spy": 724.75
   }
  ],
  "started": "2026-12-03",
- "last_session": "2026-12-08"
+ "last_session": "2026-12-09"
 }
