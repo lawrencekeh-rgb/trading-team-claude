@@ -1,8 +1,8 @@
 {
  "status": "ok",
- "started_at": "2026-12-24T03:03:26.806209+00:00",
- "finished_at": "2026-12-24T03:04:05.057807+00:00",
- "session": "2026-12-23",
+ "started_at": "2026-12-25T02:55:55.061709+00:00",
+ "finished_at": "2026-12-25T02:56:29.723109+00:00",
+ "session": "2026-12-24",
  "telegram_ok": false,
- "telegram_msg": "Telegram HTTP 400: {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: can't parse entities: Unsupported start tag \\\"\\\" at byte offset 427\"}"
+ "telegram_msg": "Telegram HTTP 400: {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: can't parse entities: Unsupported start tag \\\"\\\" at byte offset 339\"}"
 }
